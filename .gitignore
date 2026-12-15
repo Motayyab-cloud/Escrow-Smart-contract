@@ -1,0 +1,10 @@
+# Foundry output and caches
+out/
+cache/
+broadcast/
+
+# Local environment variables and secrets
+.env
+
+# Dependencies can be reinstalled from foundry.toml remappings and README instructions.
+lib/
